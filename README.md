@@ -1,9 +1,9 @@
-# rekap-garapan
+# airdrop-recap
 
-Rekap bulanan peluang garapan gratis: testnet airdrop + bug-report via GitHub.
+Monthly recap of free earning opportunities: testnet airdrops + bug reports via GitHub.
 
-- **Rekap Desember 2026:** [REKAP-2026-12.md](REKAP-2026-12.md) — 8 testnet (Aura, NOWA, Orbinum, Asentum, Rialo, Push Chain, MegaETH, Flint) + 4 peluang bug-report GitHub (AEREDIUM LOVEH, Gardens v2, Biconomy Nexus, LIT-Protocol/chipotle), status dicek ulang 1 Des 2026.
+- **December 2026 recap:** [RECAP-2026-12.md](RECAP-2026-12.md) — 8 testnets (Aura, NOWA, Orbinum, Asentum, Rialo, Push Chain, MegaETH, Flint) + 4 GitHub bug-report opportunities (AEREDIUM LOVEH, Gardens v2, Biconomy Nexus, LIT-Protocol/chipotle), status re-checked 1 Dec 2026.
 
-Isinya hanya daftar peluang publik + status. Tidak ada detail kerentanan, PoC, kredensial, atau data privat apa pun.
+It only lists public opportunities + status. No vulnerability details, PoCs, credentials, or any private data.
 
-> Tidak ada peluang yang menjamin hadiah. Semua gratis — jangan bayar untuk akses testnet, token testnet, atau "alokasi terjamin". Pakai wallet baru khusus testnet, jangan wallet mainnet.
+> No opportunity guarantees a reward. Everything is free — never pay for testnet access, testnet tokens, or "guaranteed allocation". Use a fresh wallet made only for testnets, never your mainnet wallet.
